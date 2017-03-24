@@ -68,7 +68,7 @@ request
 
 #### POST `/grade/<string:submission_id>`
 
-``json
+```json
 {
   "grades":[{
     "answer_id":"58c67c01e549a2041bf2a40c",
