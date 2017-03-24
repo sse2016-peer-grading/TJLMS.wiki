@@ -65,3 +65,21 @@ request
 	]
 }
 ```
+
+#### POST `/grade/<string:submission_id>`
+
+``json
+{
+  "grades":[{
+    "answer_id":"58c67c01e549a2041bf2a40c",
+    "score": 10
+  }, {
+    "answer_id": "58c67c01e549a2041bf2a40e",
+    "score": 10
+  }, {
+    "answer_id": "58c67c01e549a2041bf2a410",
+    "score": 10
+  }
+  ]
+}
+```
